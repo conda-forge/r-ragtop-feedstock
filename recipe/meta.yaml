@@ -3,7 +3,7 @@
 
 package:
   name: r-ragtop
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: beceb6cf242de8b4a866542dec68675c0f9113527e36ccd172628d461dab20be
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
